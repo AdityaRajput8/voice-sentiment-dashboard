@@ -36,7 +36,7 @@ By leveraging the **Wav2Vec2-XLSR-53** transformer model, this application perfo
 
 ### The Dashboard
 *(Add your screenshot of the dashboard with the chart here)*
-![Dashboard Screenshot](path_to_your_image.png)
+![Dashboard Screenshot](/Users/macbook/Desktop/Screenshot 2026-02-13 at 11.01.11 PM.png)
 
 ### The Logic (Confidence Visualization)
 The system uses a sigmoid scaling function to visualize relative confidence, ensuring that even subtle emotional cues are clearly represented to the end-user.
