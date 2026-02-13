@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Sentiment AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Voice Sentiment Dashboard</h1>
+        <p>Upload audio to analyze emotion shifts over time.</p>
+        
+        <div class="upload-section">
+            <input type="file" id="audioUpload" accept="audio/*">
+            <button onclick="uploadAudio()">Analyze Audio</button>
+        </div>
+
+        <div id="loading" style="display:none;">Analyzing... (This may take a minute)</div>
+
+        <div class="chart-container">
+            <canvas id="emotionChart"></canvas>
+        </div>
+        
+        <div id="resultsTable"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Audio Uploads
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Mac system files
+.DS_Store

@@ -1,0 +1,7 @@
+Flask
+gunicorn
+librosa
+numpy<2.0
+soundfile
+transformers
+torch
